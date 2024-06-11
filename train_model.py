@@ -1,7 +1,9 @@
+import utils.session
 import cv2
 import os
 import numpy as np
 
+import utils.transport
 # Load the Haar Cascade Classifier for face detection
 detector = cv2.CascadeClassifier("models/haarcascade_frontalface_default.xml")
 
